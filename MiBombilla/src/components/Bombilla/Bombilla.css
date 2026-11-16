@@ -1,0 +1,18 @@
+.general {
+  text-align: center;
+}
+
+.apagada, .encendida {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  margin: 15px auto;
+}
+
+.apagada {
+  background-color: #666;
+}
+
+.encendida {
+  background-color: yellow;
+}
