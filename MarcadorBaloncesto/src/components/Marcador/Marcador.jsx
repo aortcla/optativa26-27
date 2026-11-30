@@ -63,7 +63,7 @@ export function Marcador(){
             </div>
 
             <div>
-                <h3>{difPuntos()}</h3>
+                <h3>Diferencia de puntos: {difPuntos()}</h3>
             </div>
 
         </section>
