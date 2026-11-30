@@ -1,0 +1,11 @@
+.equipo {
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.puntos {
+    font-size: 4rem;
+    margin: 0.5rem 0;
+}
