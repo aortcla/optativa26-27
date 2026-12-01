@@ -1,6 +1,6 @@
 import '../botones.css';
 import styles from './Marcador.module.css';
-import { useState, useSyncExternalStore } from 'react';
+import { useState } from 'react';
 
 export function Marcador(){
 
@@ -38,6 +38,12 @@ export function Marcador(){
         return dif;
     }
 
+    function canastaAdicional(){
+        setPuntosLocal((e) => e + 2);
+        setPuntosLocal((e) => e  + 1);
+        console.log(puntosLocal);
+    }
+
     return (
 
         <section>
@@ -47,6 +53,7 @@ export function Marcador(){
                 <button className="boton" onClick={() => anotar("Local", 1)}>+1</button>
                 <button className="boton" onClick={() => anotar("Local", 2)}>+2</button>
                 <button className="boton" onClick={() => anotar("Local", 3)}>+3</button>
+                <button className='boton' onClick={canastaAdicional}>Canasta + adicional</button>
             </div>
 
             <div className={styles.equipo} style={{borderColor: 'var(--color-visitante)'}}>
