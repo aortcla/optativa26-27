@@ -18,6 +18,20 @@ function App() {
     setLectura((e) => [...e, { id: libro.id, titulo: libro.titulo, leido: false }]);
   }
 
+  function handleAlternarLeido(id) {
+  setLectura((prev) =>
+    prev.map((item) =>
+      item.id === id ? { ...item, leido: !item.leido } : item
+    )
+  );
+}
+
+function handleEliminar(id) {
+  setLectura((prev) => prev.filter((item) => item.id !== id));
+}
+
+const librosPorLeer = lectura.filter((item) => !item.leido).length;
+
   return (
     <main>
       <Buscador onBuscar={setBusqueda} />
@@ -26,8 +40,12 @@ function App() {
         <Catalogo libros={librosFiltrados} onAñadir={handleAnadir} lectura={lectura}/>
       </Caja>
       <Caja titulo="Mi lista de lectura">
-        <ListaLectura lectura={lectura} />
+        <ListaLectura lectura={lectura}
+        onAlternarLeido={handleAlternarLeido}
+        onEliminar={handleEliminar}
+        />
       </Caja>
+      <p>Libros por leer: {librosPorLeer}</p>
     </main>
   )
 }
