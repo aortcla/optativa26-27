@@ -1,6 +1,6 @@
 import styles from "./SelectorSesion.module.css";
 
-export function SelectorSesion(sesiones){
+export function SelectorSesion({sesiones}){
     return (
         <div className={styles.selector}>
             <h2>1.Elige la sesión</h2>
